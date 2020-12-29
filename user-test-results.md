@@ -1,4 +1,5 @@
-## from  
+## from @pr3ssh https://github.com/Dica-Developer/terminal-benchmark/issues/1
+
 My laptop:
 * CPU: Intel i7-6700HQ (8) @ 3.500GHz
 * GPU: NVIDIA GeForce 940MX
